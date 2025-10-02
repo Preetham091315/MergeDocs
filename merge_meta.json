@@ -1,0 +1,52 @@
+{
+  "merge_tool": "docxcompose+deterministic_markers",
+  "source_folder": "Source Documents",
+  "file_count": 9,
+  "files": [
+    {
+      "uid": "DOC01",
+      "filename": "background verification form 1.docx",
+      "position": 0
+    },
+    {
+      "uid": "DOC02",
+      "filename": "GratuityFormpdf 1.docx",
+      "position": 1
+    },
+    {
+      "uid": "DOC03",
+      "filename": "EPFNominationFormpdf 1.docx",
+      "position": 2
+    },
+    {
+      "uid": "DOC04",
+      "filename": "Bounteous_Hyd_Letterhead Template_April 2025 (1) 1.docx",
+      "position": 3
+    },
+    {
+      "uid": "DOC05",
+      "filename": "DeclarationFormforPFAccountpdf 1.docx",
+      "position": 4
+    },
+    {
+      "uid": "DOC06",
+      "filename": "DeclarationFormpdf 1.docx",
+      "position": 5
+    },
+    {
+      "uid": "DOC07",
+      "filename": "DeclarationforPFAccount Linking with Aadhar 1.docx",
+      "position": 6
+    },
+    {
+      "uid": "DOC08",
+      "filename": "LOA form 1.docx",
+      "position": 7
+    },
+    {
+      "uid": "DOC09",
+      "filename": "NDA form 1.docx",
+      "position": 8
+    }
+  ]
+}
